@@ -1,0 +1,258 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+}
+body{
+    background-color: aliceblue;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+}
+header{
+    padding: 40px;
+    background: linear-gradient(90deg,#03acdb,#303030);
+    
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+nav ul{
+    display: flex;
+    text-transform: capitalize;
+   gap: 20px;
+   flex-wrap: wrap;
+}
+.logo{
+    font-size: 25px;
+    text-transform: uppercase;
+    margin-top: -10px;
+    margin-left: 20px;
+    color: aliceblue;
+}
+nav ul li:hover{
+  background-color: aliceblue;
+  text-decoration: underline;
+}
+nav button{
+    border: none;
+    padding: 10px;
+    color: aliceblue;
+    background-color: #03db76;
+    border-radius: 5px;
+}
+/* qeybta hero-ga */
+.hero{
+    background: url("https://plus.unsplash.com/premium_photo-1681843129112-f7d11a2f17e3?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8aG9zcGl0YWx8ZW58MHx8MHx8fDA%3D");
+    background-size: cover;
+    padding: 120px 20px;
+    text-align: center;
+    background-position: center;
+}
+.hero h2{
+    text-transform: capitalize;
+    margin-bottom: 30px;
+}
+.hero form{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+.hero form input{
+    padding: 10px;
+    border: 1px solid blue;
+    border-radius: 10px;
+    text-align: center;
+    color: rgb(2, 129, 240);
+}
+.hero form button{
+    border: none;
+    border-radius: 5px;
+    padding: 10px;
+    color: aliceblue;
+    background-color: #03db76;
+}
+h2,h3{
+    text-align: center;
+    text-transform: capitalize;
+}
+/* qeybta about-ga */
+.about-section{
+background-color: antiquewhite;
+
+}
+.about-section .container-about{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    margin: 0 auto;
+}
+.about-section .about{
+    background-color: aliceblue;
+    padding: 12px 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 9px rgba(0, 0, 0, 0.4);
+    width: 250px;
+    display: flex;
+    flex-direction: column;
+   margin-bottom: 20px;
+   border: 1px solid;
+}
+.about-section .about img{
+    width: 100%;
+}
+.about-section .about h2{
+    text-transform: capitalize;
+    color: #303030;
+}
+.about-section .about p{
+    padding: 10px;
+    text-align: center;
+}
+/* qeybta servece-ga */
+.service-section{
+    padding: 60px 40px;
+    background-color: aliceblue;
+}
+.services{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+     gap: 40px;
+     flex-wrap: wrap;
+     margin: 0 auto;
+}
+.service-section .services .services-cards{
+    background-color: #303030;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    border-radius: 12px;
+    width: 250px;
+    overflow: hidden;
+    color: white;
+}
+.service-section .services .services-cards h3{
+    margin: 10px;
+    text-transform: uppercase;
+}
+.service-section .services .services-cards img{
+    width: 100%;
+    border-radius: 10px;
+}
+/* qeybta doctor-ga */
+.doctor-sections{
+padding: 60px 40px;
+background-color:aliceblue;
+b
+}
+.dector-section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+     gap: 40px;
+     flex-wrap: wrap;
+     margin: 0 auto;
+}
+.dector{
+    background-color: #333;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    border-radius: 12px;
+    width: 250px;
+    overflow: hidden;
+    text-align: center;
+    color: white;
+}
+.doctor-sections .dector-section .dector img{
+    width: 200px;
+    height: 190px;
+}
+/* qeybta contect-ga */
+.contact{
+    padding: 60px 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: aliceblue;
+}
+.contect-links{
+    width: 100%;
+    max-width: 500px;
+  display: flex;
+  flex-direction: column;
+    gap: 20px;
+    border: 2px solid black;
+    flex-wrap: wrap;
+    background-color: orange;
+}
+.form-containair {
+     
+    width: 100%;
+    max-width: 500px;
+    margin: 20px auto;
+    flex-wrap: wrap;
+
+}
+.form-containair form{
+    
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.form-containair form input{
+    padding: 10px;
+    border: 1px solid;
+    border-radius: 10px;
+}
+.form-containair form textarea{
+    padding: 20px;
+    border: 1px solid;
+    border-radius: 10px;
+}
+.form-containair form button{
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    background-color: #03db76;
+    width: 100px;
+    margin: 0 auto;
+}
+.menu-toggle{
+    display: none;
+}
+
+
+footer{
+    text-align: center;
+    padding: 10px;
+    background-color: #03acdb;
+}
+@media (max-width: 768px){
+    nav ul{
+        display: none;
+        flex-direction: column;
+        background-color: blue;
+        width: 80%;
+        position: absolute;
+        top: 60px;
+        left: 0;
+        z-index: 1000;
+    }
+    nav ul.show{
+        display: block;
+    }
+    .menu-toggle{
+        display: block;
+        background-color: red;
+        border: none;
+        font-size: 1rem;
+    }
+}
