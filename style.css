@@ -245,6 +245,7 @@ footer{
         top: 60px;
         left: 0;
         z-index: 1000;
+        color:white;
     }
     nav ul.show{
         display: block;
